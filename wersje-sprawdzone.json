@@ -1,0 +1,16 @@
+{
+  "opis": "Wersje składników Sejfu sprawdzone w działającej instalacji. aktualizuj.ps1 proponuje tylko te wersje, nigdy najnowszych z internetu.",
+  "format": 1,
+  "data": "2026-12-17",
+  "uslugi": [
+    { "usluga": "postgres",    "obraz": "postgres",                                   "wersja": "17.12" },
+    { "usluga": "qdrant",      "obraz": "qdrant/qdrant",                              "wersja": "v1.20.3" },
+    { "usluga": "n8n",         "obraz": "docker.n8n.io/n8nio/n8n",                    "wersja": "2.50.9" },
+    { "usluga": "n8n-runner",  "obraz": "n8nio/runners",                              "wersja": "2.50.9" },
+    { "usluga": "whisper",     "obraz": "onerahmet/openai-whisper-asr-webservice",    "wersja": "v2.0.1" },
+    { "usluga": "piper",       "obraz": "sejf-piper",                                 "wersja": "1.8.0" },
+    { "usluga": "sejf-push",   "obraz": "sejf-push",                                  "wersja": "1" },
+    { "usluga": "strona",      "obraz": "nginx",                                      "wersja": "1.30.9-alpine" },
+    { "usluga": "cloudflared", "obraz": "cloudflare/cloudflared",                     "wersja": "2026.12.0" }
+  ]
+}
